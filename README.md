@@ -15,6 +15,11 @@ GNT (Go Net Tool) 是一个基于 Go 语言开发的命令行 TCP 调试工具�
 
 ## 安装方法
 
+### 方法一：一键安装
+```bash
+sudo curl -L "https://github.com/OnlyTL/gnt/releases/download/0.1.1/gnt" -o /usr/local/bin/gnt && sudo chmod +x /usr/local/bin/gnt
+```
+
 ### 方法一：从源码编译 (推荐)
 
 ```bash
